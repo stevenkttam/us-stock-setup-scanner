@@ -1599,42 +1599,42 @@ SignalDate,Direction,QCGroup,TopK,Horizon,CostScenario,NTrades,TargetSlots,SlotC
 2026-10-23,Short,Unusual Volume,10,5,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
 2026-10-23,Short,Unusual Volume,40,5,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
 2026-10-23,Short,Unusual Volume,40,5,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
-2026-10-26,Long,All,10,5,Base,0,10,,10,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,All,10,5,Stress,0,10,,10,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,All,40,5,Base,0,40,,40,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,All,40,5,Stress,0,40,,40,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,QC Clear,10,5,Base,0,10,,10,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,QC Clear,10,5,Stress,0,10,,10,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,QC Clear,40,5,Base,0,40,,40,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,QC Clear,40,5,Stress,0,40,,40,1,0,pending_outcomes,,,,,,
+2026-10-26,Long,All,10,5,Base,0,10,,10,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,All,10,5,Stress,0,10,,10,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,All,40,5,Base,0,40,,40,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,All,40,5,Stress,0,40,,40,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,QC Clear,10,5,Base,0,10,,10,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,QC Clear,10,5,Stress,0,10,,10,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,QC Clear,40,5,Base,0,40,,40,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,QC Clear,40,5,Stress,0,40,,40,2,0,pending_outcomes,,,,,,
 2026-10-26,Long,QC Flagged,10,5,Base,10,10,1.0,10,0,0,complete,-0.014005854512118018,0.005855029497783548,-0.015005854512118019,-0.015005854512118019,0.4,0.4
 2026-10-26,Long,QC Flagged,10,5,Stress,10,10,1.0,10,0,0,complete,-0.014005854512118018,0.005855029497783548,-0.01650585451211802,-0.01650585451211802,0.4,0.4
 2026-10-26,Long,QC Flagged,40,5,Base,10,40,0.25,10,0,0,complete,-0.0035014636280295045,0.001463757374445887,-0.0037514636280295047,-0.015005854512118019,0.4,0.4
 2026-10-26,Long,QC Flagged,40,5,Stress,10,40,0.25,10,0,0,complete,-0.0035014636280295045,0.001463757374445887,-0.004126463628029505,-0.01650585451211802,0.4,0.4
-2026-10-26,Long,No Unusual Volume,10,5,Base,0,10,,10,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,No Unusual Volume,10,5,Stress,0,10,,10,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,No Unusual Volume,40,5,Base,0,40,,40,1,0,pending_outcomes,,,,,,
-2026-10-26,Long,No Unusual Volume,40,5,Stress,0,40,,40,1,0,pending_outcomes,,,,,,
+2026-10-26,Long,No Unusual Volume,10,5,Base,0,10,,10,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,No Unusual Volume,10,5,Stress,0,10,,10,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,No Unusual Volume,40,5,Base,0,40,,40,2,0,pending_outcomes,,,,,,
+2026-10-26,Long,No Unusual Volume,40,5,Stress,0,40,,40,2,0,pending_outcomes,,,,,,
 2026-10-26,Long,Unusual Volume,10,5,Base,3,10,0.3,3,0,0,complete,-0.00040946486854247997,0.00554880033442798,-0.0007094648685424798,-0.0023648828951415997,0.3333333333333333,0.3333333333333333
 2026-10-26,Long,Unusual Volume,10,5,Stress,3,10,0.3,3,0,0,complete,-0.00040946486854247997,0.00554880033442798,-0.00115946486854248,-0.0038648828951415998,0.3333333333333333,0.3333333333333333
 2026-10-26,Long,Unusual Volume,40,5,Base,3,40,0.075,3,0,0,complete,-0.00010236621713561999,0.001387200083606995,-0.00017736621713561996,-0.0023648828951415997,0.3333333333333333,0.3333333333333333
 2026-10-26,Long,Unusual Volume,40,5,Stress,3,40,0.075,3,0,0,complete,-0.00010236621713561999,0.001387200083606995,-0.00028986621713562,-0.0038648828951415998,0.3333333333333333,0.3333333333333333
 2026-10-26,Short,All,10,5,Base,10,10,1.0,10,0,0,complete,0.009259812882770321,-0.01060107112713125,0.007664574787532219,0.007664574787532219,0.7,0.7
 2026-10-26,Short,All,10,5,Stress,10,10,1.0,10,0,0,complete,0.009259812882770321,-0.01060107112713125,0.00477568589864333,0.00477568589864333,0.7,0.7
-2026-10-26,Short,All,40,5,Base,0,40,,40,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,All,40,5,Stress,0,40,,40,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,QC Clear,10,5,Base,0,10,,10,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,QC Clear,10,5,Stress,0,10,,10,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,QC Clear,40,5,Base,0,40,,40,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,QC Clear,40,5,Stress,0,40,,40,0,1,unscorable_missing_outcome,,,,,,
+2026-10-26,Short,All,40,5,Base,0,40,,40,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,All,40,5,Stress,0,40,,40,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,QC Clear,10,5,Base,0,10,,10,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,QC Clear,10,5,Stress,0,10,,10,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,QC Clear,40,5,Base,0,40,,40,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,QC Clear,40,5,Stress,0,40,,40,1,0,pending_outcomes,,,,,,
 2026-10-26,Short,QC Flagged,10,5,Base,10,10,1.0,10,0,0,complete,0.02730755055255587,0.0074466665426542915,0.02571231245731779,0.02571231245731779,0.6,0.6
 2026-10-26,Short,QC Flagged,10,5,Stress,10,10,1.0,10,0,0,complete,0.02730755055255587,0.0074466665426542915,0.02282342356842889,0.02282342356842889,0.6,0.6
 2026-10-26,Short,QC Flagged,40,5,Base,10,40,0.25,10,0,0,complete,0.006826887638138967,0.0018616666356635729,0.006428078114329447,0.02571231245731779,0.6,0.6
 2026-10-26,Short,QC Flagged,40,5,Stress,10,40,0.25,10,0,0,complete,0.006826887638138967,0.0018616666356635729,0.005705855892107222,0.02282342356842889,0.6,0.6
-2026-10-26,Short,No Unusual Volume,10,5,Base,0,10,,10,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,No Unusual Volume,10,5,Stress,0,10,,10,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,No Unusual Volume,40,5,Base,0,40,,40,0,1,unscorable_missing_outcome,,,,,,
-2026-10-26,Short,No Unusual Volume,40,5,Stress,0,40,,40,0,1,unscorable_missing_outcome,,,,,,
+2026-10-26,Short,No Unusual Volume,10,5,Base,0,10,,10,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,No Unusual Volume,10,5,Stress,0,10,,10,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,No Unusual Volume,40,5,Base,0,40,,40,1,0,pending_outcomes,,,,,,
+2026-10-26,Short,No Unusual Volume,40,5,Stress,0,40,,40,1,0,pending_outcomes,,,,,,
 2026-10-26,Short,Unusual Volume,10,5,Base,3,10,0.3,3,0,0,complete,-0.00165360942463523,-0.007611874627605699,-0.00213218085320666,-0.0071072695106888665,0.3333333333333333,0.3333333333333333
 2026-10-26,Short,Unusual Volume,10,5,Stress,3,10,0.3,3,0,0,complete,-0.00165360942463523,-0.007611874627605699,-0.00299884751987333,-0.009996158399577766,0.3333333333333333,0.3333333333333333
 2026-10-26,Short,Unusual Volume,40,5,Base,3,40,0.075,3,0,0,complete,-0.0004134023561588075,-0.0019029686569014249,-0.000533045213301665,-0.0071072695106888665,0.3333333333333333,0.3333333333333333

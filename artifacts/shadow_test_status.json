@@ -4,7 +4,7 @@
   "research_only": true,
   "production_ready": false,
   "new_signals_added_this_run": 0,
-  "signal_seed_note": "refusing stale/non-session snapshot: signal date 2026-12-03 does not match scheduled run date 2026-12-04",
+  "signal_seed_note": "refusing stale/non-session snapshot: signal date 2026-12-04 does not match scheduled run date 2026-12-05",
   "allow_new_signals": true,
   "ledger_events": 4191,
   "unique_signal_dates": 16,
@@ -12,8 +12,8 @@
   "short_events": 1959,
   "valid_signal_bars": 4191,
   "invalid_signal_bars": 0,
-  "completed_1d_outcomes": 4057,
-  "pending_1d_outcomes": 134,
+  "completed_1d_outcomes": 4187,
+  "pending_1d_outcomes": 4,
   "invalid_1d_outcomes": 0,
   "completed_3d_outcomes": 4052,
   "pending_3d_outcomes": 139,
@@ -26,8 +26,8 @@
   "invalid_10d_outcomes": 0,
   "outcome_status_counts_by_horizon": {
     "1": {
-      "complete": 4057,
-      "pending": 134,
+      "complete": 4187,
+      "pending": 4,
       "invalid": 0
     },
     "3": {
@@ -53,11 +53,11 @@
     "countertrend": 589
   },
   "outcome_update_counts_this_run": {
-    "complete": 0,
-    "pending": 3627,
+    "complete": 130,
+    "pending": 3517,
     "invalid": 0
   },
-  "latest_market_date": "2026-12-03",
+  "latest_market_date": "2026-12-04",
   "cost_assumptions": {
     "Base": {
       "round_trip_cost_bps": 10.0,

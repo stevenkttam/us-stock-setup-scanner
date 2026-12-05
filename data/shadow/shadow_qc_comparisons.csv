@@ -1,12 +1,12 @@
 Direction,CostScenario,Horizon,Comparison,PairedSignalDates,MeanNetPnLDifference,DiffCI95Low,DiffCI95High,DifferencePositiveSupported,CIStatus,MinimumPairedDates,FilterEvidenceStatus
-Long,Base,1,QC Clear minus All,14,-0.0011587628890195438,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Long,Base,1,QC Flagged minus All,14,-0.0033095424947357254,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Long,Stress,1,QC Clear minus All,14,-0.0011587628890195438,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Long,Stress,1,QC Flagged minus All,14,-0.0029131139233071575,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Short,Base,1,QC Clear minus All,15,0.0036691501297485317,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Short,Base,1,QC Flagged minus All,15,-3.8954640496186714e-05,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Short,Stress,1,QC Clear minus All,15,0.004261742722341127,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
-Short,Stress,1,QC Flagged minus All,15,0.00010326758172602968,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Long,Base,1,QC Clear minus All,15,-0.0009775554651988267,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Long,Base,1,QC Flagged minus All,15,-0.004845637405705938,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Long,Stress,1,QC Clear minus All,15,-0.0009775554651988267,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Long,Stress,1,QC Flagged minus All,15,-0.004475637405705942,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Short,Base,1,QC Clear minus All,16,0.0029735957875356026,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Short,Base,1,QC Flagged minus All,16,-0.0005062795058825601,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Short,Stress,1,QC Clear minus All,16,0.0035291513430911596,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
+Short,Stress,1,QC Flagged minus All,16,-0.00037294617254923226,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
 Long,Base,3,QC Clear minus All,11,-0.0013447262660447722,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
 Long,Base,3,QC Flagged minus All,11,-0.02645247192337709,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases
 Long,Stress,3,QC Clear minus All,11,-0.0013447262660447727,,,False,need >= 20 paired scorable dates for block CI,200,Collecting; need 200 paired dates under both cost cases

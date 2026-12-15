@@ -2,19 +2,19 @@
 
 - Status: **success**
 - Research only: **True**
-- Latest market date: **2026-12-11**
-- Signal events: **4,191** across **16** signal dates
-- Long / Short: **2,232 / 1,959**
-- New events added on this run: **0**
+- Latest market date: **2026-12-15**
+- Signal events: **4,194** across **17** signal dates
+- Long / Short: **2,234 / 1,960**
+- New events added on this run: **3**
 
 ## Outcome maturity
 
 | Holding horizon | Complete events | Pending events | Invalid/unusable events |
 |---:|---:|---:|---:|
-| 1 sessions | 4,187 | 4 | 0 |
-| 3 sessions | 4,182 | 9 | 0 |
-| 5 sessions | 4,178 | 13 | 0 |
-| 10 sessions | 4,045 | 146 | 0 |
+| 1 sessions | 4,187 | 5 | 2 |
+| 3 sessions | 4,182 | 10 | 2 |
+| 5 sessions | 4,178 | 14 | 2 |
+| 10 sessions | 4,045 | 147 | 2 |
 
 ## Primary portfolio view
 
@@ -22,11 +22,11 @@ Top 10 candidates, 5-session horizon, Base cost assumption. Returns are normaliz
 
 | Direction | QC group | Signal dates | Scorable | Pending | Unscorable | Mean net portfolio return/date | 95% CI | Evidence gate |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| Long | All | 16 | 11 | 5 | 0 | 1.34% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
-| Long | No Unusual Volume | 16 | 11 | 5 | 0 | 1.28% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
-| Long | QC Clear | 16 | 11 | 5 | 0 | 1.21% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
-| Long | QC Flagged | 16 | 15 | 1 | 0 | -1.05% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
-| Long | Unusual Volume | 16 | 15 | 1 | 0 | -0.49% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
+| Long | All | 17 | 11 | 6 | 0 | 1.34% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
+| Long | No Unusual Volume | 17 | 11 | 6 | 0 | 1.28% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
+| Long | QC Clear | 17 | 11 | 6 | 0 | 1.21% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
+| Long | QC Flagged | 17 | 16 | 1 | 0 | -0.98% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
+| Long | Unusual Volume | 17 | 16 | 1 | 0 | -0.46% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
 | Short | All | 16 | 16 | 0 | 0 | -0.85% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
 | Short | No Unusual Volume | 16 | 15 | 1 | 0 | -1.26% | Not available yet | Collecting; need 200 scorable dates under both cost cases |
 | Short | QC Clear | 16 | 15 | 1 | 0 | -0.43% | Not available yet | Collecting; need 200 scorable dates under both cost cases |

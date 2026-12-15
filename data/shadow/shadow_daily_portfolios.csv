@@ -639,6 +639,26 @@ SignalDate,Direction,QCGroup,TopK,Horizon,CostScenario,NTrades,TargetSlots,SlotC
 2026-12-03,Short,Unusual Volume,10,1,Stress,4,10,0.4,4,0,0,complete,0.01167675886037586,0.008391164940096429,0.010518028701645702,0.026295071754114253,0.75,0.75
 2026-12-03,Short,Unusual Volume,40,1,Base,4,40,0.1,4,0,0,complete,0.002919189715093965,0.0020977912350241073,0.002807284953189202,0.02807284953189202,0.75,0.75
 2026-12-03,Short,Unusual Volume,40,1,Stress,4,40,0.1,4,0,0,complete,0.002919189715093965,0.0020977912350241073,0.0026295071754114255,0.026295071754114253,0.75,0.75
+2026-12-15,Long,All,10,1,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,10,1,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,1,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,1,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,1,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,1,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,1,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,1,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Flagged,10,1,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,10,1,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,1,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,1,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,No Unusual Volume,10,1,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,10,1,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,1,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,1,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,Unusual Volume,10,1,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,10,1,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,1,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,1,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
 2026-10-14,Long,All,10,3,Base,10,10,1.0,10,0,0,complete,-0.00343133732958137,-0.0037314749723221007,-0.004431337329581371,-0.004431337329581371,0.3,0.3
 2026-10-14,Long,All,10,3,Stress,10,10,1.0,10,0,0,complete,-0.00343133732958137,-0.0037314749723221007,-0.00593133732958137,-0.00593133732958137,0.3,0.3
 2026-10-14,Long,All,40,3,Base,40,40,1.0,40,0,0,complete,-0.007945689962475421,-0.008245827605216147,-0.008945689962475422,-0.008945689962475422,0.35,0.35
@@ -1279,6 +1299,26 @@ SignalDate,Direction,QCGroup,TopK,Horizon,CostScenario,NTrades,TargetSlots,SlotC
 2026-12-03,Short,Unusual Volume,10,3,Stress,4,10,0.4,4,0,0,complete,0.007286049118946788,0.001973493673821881,0.005809858642756309,0.014524646606890772,0.75,0.75
 2026-12-03,Short,Unusual Volume,40,3,Base,4,40,0.1,4,0,0,complete,0.001821512279736697,0.0004933734184554702,0.0016857979940224075,0.016857979940224074,0.75,0.75
 2026-12-03,Short,Unusual Volume,40,3,Stress,4,40,0.1,4,0,0,complete,0.001821512279736697,0.0004933734184554702,0.0014524646606890773,0.014524646606890772,0.75,0.75
+2026-12-15,Long,All,10,3,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,10,3,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,3,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,3,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,3,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,3,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,3,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,3,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Flagged,10,3,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,10,3,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,3,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,3,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,No Unusual Volume,10,3,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,10,3,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,3,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,3,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,Unusual Volume,10,3,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,10,3,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,3,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,3,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
 2026-10-14,Long,All,10,5,Base,10,10,1.0,10,0,0,complete,0.018403483283582177,0.009476857697326072,0.017403483283582176,0.017403483283582176,0.7,0.7
 2026-10-14,Long,All,10,5,Stress,10,10,1.0,10,0,0,complete,0.018403483283582177,0.009476857697326072,0.015903483283582178,0.015903483283582178,0.7,0.7
 2026-10-14,Long,All,40,5,Base,40,40,1.0,40,0,0,complete,0.001092358915445502,-0.007834266670810608,9.235891544550111e-05,9.235891544550111e-05,0.6,0.575
@@ -1919,6 +1959,26 @@ SignalDate,Direction,QCGroup,TopK,Horizon,CostScenario,NTrades,TargetSlots,SlotC
 2026-12-03,Short,Unusual Volume,10,5,Stress,4,10,0.4,4,0,0,complete,0.015044169641050608,-0.0016345220876300495,0.013250518847399823,0.033126297118499556,0.75,0.75
 2026-12-03,Short,Unusual Volume,40,5,Base,4,40,0.1,4,0,0,complete,0.003761042410262652,-0.0004086305219075124,0.003601518600738843,0.03601518600738843,0.75,0.75
 2026-12-03,Short,Unusual Volume,40,5,Stress,4,40,0.1,4,0,0,complete,0.003761042410262652,-0.0004086305219075124,0.003312629711849956,0.033126297118499556,0.75,0.75
+2026-12-15,Long,All,10,5,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,10,5,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,5,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,5,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,5,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,5,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,5,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,5,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Flagged,10,5,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,10,5,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,5,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,5,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,No Unusual Volume,10,5,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,10,5,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,5,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,5,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,Unusual Volume,10,5,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,10,5,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,5,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,5,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
 2026-10-14,Long,All,10,10,Base,10,10,1.0,10,0,0,complete,0.037996121654206884,0.030087478837118865,0.03699612165420688,0.03699612165420688,0.5,0.5
 2026-10-14,Long,All,10,10,Stress,10,10,1.0,10,0,0,complete,0.037996121654206884,0.030087478837118865,0.03549612165420689,0.03549612165420689,0.5,0.4
 2026-10-14,Long,All,40,10,Base,40,40,1.0,40,0,0,complete,0.004748196287394859,-0.003160446529693166,0.0037481962873948645,0.0037481962873948645,0.475,0.425
@@ -2559,3 +2619,23 @@ SignalDate,Direction,QCGroup,TopK,Horizon,CostScenario,NTrades,TargetSlots,SlotC
 2026-12-03,Short,Unusual Volume,10,10,Stress,0,10,,4,4,0,pending_outcomes,,,,,,
 2026-12-03,Short,Unusual Volume,40,10,Base,0,40,,4,4,0,pending_outcomes,,,,,,
 2026-12-03,Short,Unusual Volume,40,10,Stress,0,40,,4,4,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,10,10,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,10,10,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,10,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,All,40,10,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,10,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,10,10,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,10,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Clear,40,10,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,QC Flagged,10,10,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,10,10,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,10,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,QC Flagged,40,10,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,No Unusual Volume,10,10,Base,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,10,10,Stress,0,10,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,10,Base,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,No Unusual Volume,40,10,Stress,0,40,,1,1,0,pending_outcomes,,,,,,
+2026-12-15,Long,Unusual Volume,10,10,Base,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,10,10,Stress,0,10,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,10,Base,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,
+2026-12-15,Long,Unusual Volume,40,10,Stress,0,40,0.0,0,0,0,no_candidates,0.0,0.0,0.0,,,

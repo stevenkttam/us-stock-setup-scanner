@@ -3,61 +3,61 @@
   "research_version": "V16 Prospective QC Shadow Test",
   "research_only": true,
   "production_ready": false,
-  "new_signals_added_this_run": 0,
-  "signal_seed_note": "refusing stale/non-session snapshot: signal date 2026-12-11 does not match scheduled run date 2026-12-12",
+  "new_signals_added_this_run": 3,
+  "signal_seed_note": "added 3 unique candidate events for signal date 2026-12-15",
   "allow_new_signals": true,
-  "ledger_events": 4191,
-  "unique_signal_dates": 16,
-  "long_events": 2232,
-  "short_events": 1959,
-  "valid_signal_bars": 4191,
-  "invalid_signal_bars": 0,
+  "ledger_events": 4194,
+  "unique_signal_dates": 17,
+  "long_events": 2234,
+  "short_events": 1960,
+  "valid_signal_bars": 4192,
+  "invalid_signal_bars": 2,
   "completed_1d_outcomes": 4187,
-  "pending_1d_outcomes": 4,
-  "invalid_1d_outcomes": 0,
+  "pending_1d_outcomes": 5,
+  "invalid_1d_outcomes": 2,
   "completed_3d_outcomes": 4182,
-  "pending_3d_outcomes": 9,
-  "invalid_3d_outcomes": 0,
+  "pending_3d_outcomes": 10,
+  "invalid_3d_outcomes": 2,
   "completed_5d_outcomes": 4178,
-  "pending_5d_outcomes": 13,
-  "invalid_5d_outcomes": 0,
+  "pending_5d_outcomes": 14,
+  "invalid_5d_outcomes": 2,
   "completed_10d_outcomes": 4045,
-  "pending_10d_outcomes": 146,
-  "invalid_10d_outcomes": 0,
+  "pending_10d_outcomes": 147,
+  "invalid_10d_outcomes": 2,
   "outcome_status_counts_by_horizon": {
     "1": {
       "complete": 4187,
-      "pending": 4,
-      "invalid": 0
+      "pending": 5,
+      "invalid": 2
     },
     "3": {
       "complete": 4182,
-      "pending": 9,
-      "invalid": 0
+      "pending": 10,
+      "invalid": 2
     },
     "5": {
       "complete": 4178,
-      "pending": 13,
-      "invalid": 0
+      "pending": 14,
+      "invalid": 2
     },
     "10": {
       "complete": 4045,
-      "pending": 146,
-      "invalid": 0
+      "pending": 147,
+      "invalid": 2
     }
   },
   "qc_event_counts": {
-    "clear": 3249,
-    "flagged": 942,
-    "unusual_volume": 49,
+    "clear": 3251,
+    "flagged": 943,
+    "unusual_volume": 50,
     "countertrend": 589
   },
   "outcome_update_counts_this_run": {
     "complete": 0,
-    "pending": 3091,
-    "invalid": 0
+    "pending": 3736,
+    "invalid": 2
   },
-  "latest_market_date": "2026-12-11",
+  "latest_market_date": "2026-12-15",
   "cost_assumptions": {
     "Base": {
       "round_trip_cost_bps": 10.0,

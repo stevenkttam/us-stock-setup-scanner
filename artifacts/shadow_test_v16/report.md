@@ -2,7 +2,7 @@
 
 - Status: **success**
 - Research only: **True**
-- Latest market date: **2026-12-17**
+- Latest market date: **2026-12-18**
 - Signal events: **4,194** across **17** signal dates
 - Long / Short: **2,234 / 1,960**
 - New events added on this run: **0**
@@ -12,7 +12,7 @@
 | Holding horizon | Complete events | Pending events | Invalid/unusable events |
 |---:|---:|---:|---:|
 | 1 sessions | 4,188 | 4 | 2 |
-| 3 sessions | 4,182 | 10 | 2 |
+| 3 sessions | 4,183 | 9 | 2 |
 | 5 sessions | 4,178 | 14 | 2 |
 | 10 sessions | 4,175 | 17 | 2 |
 

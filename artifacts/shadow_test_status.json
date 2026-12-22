@@ -4,7 +4,7 @@
   "research_only": true,
   "production_ready": false,
   "new_signals_added_this_run": 0,
-  "signal_seed_note": "refusing stale/non-session snapshot: signal date 2026-12-18 does not match scheduled run date 2026-12-19",
+  "signal_seed_note": "refusing stale/non-session snapshot: signal date 2026-12-21 does not match scheduled run date 2026-12-22",
   "allow_new_signals": true,
   "ledger_events": 4194,
   "unique_signal_dates": 17,
@@ -53,11 +53,11 @@
     "countertrend": 589
   },
   "outcome_update_counts_this_run": {
-    "complete": 1,
-    "pending": 3256,
+    "complete": 0,
+    "pending": 3984,
     "invalid": 2
   },
-  "latest_market_date": "2026-12-18",
+  "latest_market_date": "2026-12-21",
   "cost_assumptions": {
     "Base": {
       "round_trip_cost_bps": 10.0,

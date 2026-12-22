@@ -2,7 +2,7 @@
 
 - Status: **success**
 - Research only: **True**
-- Latest market date: **2026-12-18**
+- Latest market date: **2026-12-21**
 - Signal events: **4,194** across **17** signal dates
 - Long / Short: **2,234 / 1,960**
 - New events added on this run: **0**
